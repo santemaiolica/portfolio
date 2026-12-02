@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Il mese in M&amp;A · Novembre 2026</title>
+<meta name="description" content="Il mese in M&amp;A, numero 2, novembre 2026, nel formato Appunti di M&amp;A: 136 operazioni sul mercato italiano lette per la strategia che le muove.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,400;9..144,900&family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+/* VOICE work, written as Sante's daily "Appunti di M&A" notebook
+   IDEA the whole issue is one sheet of squared notebook paper, like the LinkedIn posters
+   PICTURE marker-drawn bar charts and red circled numbers; the deal posters as they appeared
+   COLOUR grid paper #fbfaf4, ink #14213d, marker red #d62828, highlighter yellow #ffe14d, pen blue #1f4fbf
+   TYPE Fraunces 900 titles, Space Grotesk text, Caveat notes, IBM Plex Mono labels
+   LAYOUT one sheet up to 1080px; text beside or above full-width charts; on phones one column */
+:root{color-scheme:light;--desk:#e7e3d8;--sheet:#fbfaf4;--grid:#dbe4ef;--ink:#14213d;--muted:#4a5568;--red:#d62828;--blue:#1f4fbf;--yel:#ffe14d;--pin:#ffe873;--track:#e6e9ef;--serif:'Fraunces',Georgia,serif;--sans:'Space Grotesk',system-ui,sans-serif;--hand:'Caveat','Comic Sans MS',cursive;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#10161f}}
+:root[data-theme="dark"]{--desk:#10161f}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--desk);color:var(--ink);font:16px/1.6 var(--sans);margin:0;overflow-x:clip}
+.sheet{max-width:1080px;margin:clamp(0px,2vw,28px) auto;background-color:var(--sheet);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;border:1px solid #d9d4c6;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,.05);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-bottom:40px}
+.pilot{background:var(--pin);color:#5a4300;border:1px dashed #b89a00;padding:8px 14px;font:500 13px/1.3 var(--mono);margin-top:16px;display:inline-block;transform:rotate(-.6deg)}
+.col{max-width:760px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;font:500 13px/1.3 var(--mono);letter-spacing:.06em;color:var(--muted);padding-top:22px}
+header.mast{padding-block:18px 30px;border-bottom:3px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px 32px;align-items:end}
+h1,h2,h3{font-family:var(--serif);font-weight:900;letter-spacing:-.02em;margin:0;line-height:1.05}
+header.mast h1{font-size:clamp(46px,8vw,84px);line-height:1}
+.hl{white-space:nowrap;background:linear-gradient(transparent 52%,var(--yel) 52%,var(--yel) 92%,transparent 92%);padding-inline:4px;margin-left:-4px}
+.dek{font:400 clamp(19px,2.3vw,23px)/1.35 var(--serif);margin:12px 0 0;max-width:36ch}
+.pin{background:var(--pin);transform:rotate(-2deg);padding:14px 18px;box-shadow:0 6px 12px rgba(0,0,0,.12);font:700 26px/1.05 var(--hand);color:var(--ink);display:grid;gap:6px;max-width:15em}
+.pin span{font:500 11px/1 var(--mono);letter-spacing:.08em;color:#6b5a00}
+section{padding-block:36px;display:grid;gap:20px;border-bottom:1px dashed #b8c3d3}
+.kick{font:500 13px/1.2 var(--mono);letter-spacing:.06em;color:var(--red)}
+h2{font-size:clamp(26px,3.4vw,36px)}
+.prose{display:grid;gap:12px}
+.prose p{margin:0;max-width:68ch}
+.note{font:700 25px/1.1 var(--hand);color:var(--red);transform:rotate(-1deg);justify-self:start}
+.note.blue{color:var(--blue)}
+.letter{background:#fff;border:2px solid var(--ink);padding:22px 24px 22px 40px;position:relative;font:400 18px/1.6 var(--serif);display:grid;gap:12px}
+.letter::before{content:"";position:absolute;left:22px;top:0;bottom:0;border-left:2px solid #f0a8a8}
+.letter p{margin:0}
+.letter .sign{font:700 30px/1.1 var(--hand);color:var(--blue)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:14px}
+.num{background:#fff;border:2px solid var(--ink);padding:18px;display:grid;gap:10px;align-content:start;justify-items:start}
+.num b{font:700 clamp(40px,5vw,52px)/1 var(--hand);color:var(--red);border:3px solid var(--red);border-radius:50%;padding:6px 16px;transform:rotate(-4deg);white-space:nowrap}
+.num span{font-size:15px;line-height:1.4}
+.chart{background:#fff;border:2px solid var(--ink);padding:18px 18px 12px;display:grid;gap:10px}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.bars li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.6em;gap:12px;align-items:center;font-size:14px}
+.bars li span{line-height:1.25}
+.bars li b{font:500 13px/1 var(--mono);text-align:right;white-space:nowrap}
+.bt{height:14px;background:var(--track);border-radius:2px;overflow:hidden}
+.bt i{display:block;height:100%;background:var(--ink);border-radius:0 7px 7px 0}
+.bars li:first-child .bt i{background:var(--red)}
+.cap{margin:0;font:500 12px/1.4 var(--mono);color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22em),1fr));gap:16px}
+.levers{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.levers li{display:grid;grid-template-columns:12em 34px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border:2px solid var(--ink);padding:12px 16px;font-size:15px}
+.levers li b{font:700 24px/1.05 var(--hand);color:var(--red)}
+.levers svg{width:34px;height:20px}
+.deals{display:grid;gap:30px}
+.deal{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:28px;row-gap:8px;align-content:start;grid-auto-rows:min-content}
+.deal .pw{grid-row:1 / span 6}
+.pw{container-type:inline-size}
+.deal .key{font:700 24px/1 var(--hand);color:var(--red)}
+.deal .when{font:500 12px/1.2 var(--mono);color:var(--muted);letter-spacing:.04em}
+.deal h3{font-size:23px}
+.deal p{margin:0;font-size:15px}
+.deal .links a{color:var(--blue);font-weight:700;text-decoration:none}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;border-top:3px solid var(--ink);margin-top:8px;padding-top:12px;font:500 13px/1.3 var(--sans);color:var(--muted)}
+.top{display:flex;gap:10px;font-size:13px;padding-top:22px;color:var(--muted)}
+.top a{color:var(--blue);text-decoration:none;font-weight:700}
+/* Appunti di M&A: poster 4:5 */
+.poster{aspect-ratio:4/5;container-type:inline-size;position:relative;overflow:hidden;color:#14213d;background-color:#fbfaf4;background-image:linear-gradient(#dbe4ef 1px,transparent 1px),linear-gradient(90deg,#dbe4ef 1px,transparent 1px);background-size:5cqw 5cqw;border:1px solid #d9d4c6;border-radius:4px;padding:6cqw 6cqw 4.5cqw;display:flex;flex-direction:column;justify-content:space-between;gap:2cqw;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.a-head{display:flex;justify-content:space-between;gap:2cqw;font:500 2.7cqw/1.2 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em;color:#4a5568}
+.a-title{font:900 8.2cqw/1.04 'Fraunces',Georgia,serif;letter-spacing:-.02em;display:flex;flex-direction:column;align-items:flex-start}
+.a-hl{background:linear-gradient(transparent 52%,#ffe14d 52%,#ffe14d 92%,transparent 92%);padding-inline:.6cqw;margin-left:-.6cqw}
+.a-mid{display:flex;align-items:center;gap:3cqw}
+.a-circle{font:700 7cqw/1 'Caveat','Comic Sans MS',cursive;color:#d62828;border:.7cqw solid #d62828;border-radius:50%;padding:1.6cqw 3cqw;transform:rotate(-4deg);white-space:nowrap}
+.a-red{font:700 5.2cqw/1.05 'Caveat','Comic Sans MS',cursive;color:#d62828}
+.a-boxes{display:grid;grid-template-columns:minmax(0,1fr) 8cqw minmax(0,1fr);align-items:center;gap:1.5cqw}
+.a-box{background:#fff;border:.5cqw solid #14213d;padding:2.2cqw;display:grid;gap:.8cqw;align-content:start;min-height:100%}
+.a-box .a-lab{font:500 2.1cqw/1.2 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.04em;color:#4a5568}
+.a-box b{font:700 4.2cqw/1.1 'Space Grotesk',system-ui,sans-serif}
+.a-box .a-val{font:500 2.9cqw/1.2 'Space Grotesk',system-ui,sans-serif}
+.a-arrow{width:100%;height:auto}
+.a-blue{font:700 5cqw/1.05 'Caveat','Comic Sans MS',cursive;color:#1f4fbf}
+.poster .pin{transform:rotate(-1.5deg);padding:2.6cqw 3cqw;box-shadow:0 .8cqw 1.4cqw rgba(0,0,0,.12);font:700 5.2cqw/1.05 'Caveat','Comic Sans MS',cursive;gap:.8cqw;align-self:flex-end;max-width:82%}
+.poster .pin span{font:500 2.2cqw/1 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;color:#6b5a00}
+.a-foot{display:flex;justify-content:space-between;gap:3cqw;border-top:.3cqw solid #14213d;padding-top:1.6cqw;font:500 2.2cqw/1.25 'Space Grotesk',system-ui,sans-serif;color:#4a5568}
+.a-foot span:last-child{text-align:right}
+@media (max-width:640px){
+header.mast{grid-template-columns:1fr}
+header.mast .pin{justify-self:start}
+.bars li{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 5em;gap:8px;font-size:13px}
+.levers li{grid-template-columns:1fr;gap:4px}
+.levers svg{display:none}
+.deal{grid-template-columns:1fr}
+.deal .pw{grid-row:auto;max-width:420px}
+.letter{font-size:17px;padding:18px 16px 18px 32px}
+.letter::before{left:16px}
+}
+@media print{
+body{background:#fff}
+.sheet{margin:0;border:0;box-shadow:none}
+header.mast{padding-block:0 4mm}
+header.mast h1{font-size:50px}
+.dek{font-size:16px}
+section{padding-block:4mm;gap:3mm}
+.letter{font-size:12.6px;line-height:1.45;padding:4mm 5mm 4mm 9mm}
+.letter .sign{font-size:20px}
+.num b{font-size:30px}
+.num{padding:3mm}
+.num span{font-size:10.5px}
+.prose p{font-size:12px;line-height:1.45}
+.note{font-size:17px}
+.chart{padding:3mm 3.5mm 2mm;gap:2mm}
+.bars{gap:1.3mm}
+.bars li{font-size:10.5px;grid-template-columns:minmax(0,13em) minmax(0,1fr) 5em}
+.bt{height:7px}
+.cap{font-size:9px}
+.levers li{grid-template-columns:11em 24px minmax(0,1fr);padding:1.6mm 3mm;font-size:11px}
+.levers li b{font-size:16px}
+}
+</style>
+</head>
+<body style="margin:0">
+<div class="sheet">
+<nav class="top"><a href="./">Portfolio</a><span>·</span><a href="newsletter.html">Archivio newsletter</a></nav>
+<div class="head"><span>APPUNTI DI M&amp;A · IL MESE</span><span>n. 2 · NOVEMBRE 2026</span></div>
+<header class="mast"><div><h1>Il mese <span class="hl">in M&amp;A.</span></h1>
+<p class="dek">A novembre si compra soprattutto chi fa lo stesso mestiere: il consolidamento guida due operazioni strategiche su tre.</p></div>
+<div class="pin"><span>IN QUESTO NUMERO</span>136 operazioni, lette una per una.</div></header>
+
+<section><div class="col prose"><div class="kick">LA LETTERA</div><div class="letter"><p>Novembre ha contato 136 operazioni, 4 in più di ottobre. Il numero da solo dice poco. Conta di più il modo in cui si è comprato.</p>
+<p>Nelle operazioni con una logica industriale, la leva principale è stata il consolidamento in 61 casi su 94. A ottobre erano 44 su 96. Si compra chi fa lo stesso mestiere, spesso nella regione accanto.</p>
+<p>Il private equity lo ha fatto con metodo. Bianalisi ha annunciato sei acquisizioni nella diagnostica. Xenon ha riunito cinque società di cybersecurity in un nuovo polo. Su 47 operazioni dei fondi, 27 sono add-on.</p>
+<p>L'estero ha pesato meno. Gli acquisti italiani fuori confine scendono a 14, erano 21. Chi è uscito lo ha fatto con passi precisi: SECO in Cina, Princes in Francia, Bending Spoons negli Stati Uniti.</p>
+<p>Un dato che seguo da vicino resta stabile. Quando il motivo della vendita è noto, in più di metà dei casi chi vende resta socio o alla guida.</p>
+<p>Nelle pagine che seguono trovate i numeri e cinque operazioni che ho commentato durante il mese.</p>
+<p class="sign">Buona lettura, Sante</p></div></div></section>
+
+<section><div class="kick">IL MESE IN TRE NUMERI</div><div class="nums">
+<div class="num"><b>136</b><span>operazioni annunciate a novembre (erano 132 a ottobre)</span></div>
+<div class="num"><b>65%</b><span>delle operazioni strategiche e add-on ha il consolidamento come leva principale (46% a ottobre)</span></div>
+<div class="num"><b>47</b><span>operazioni del private equity, 27 delle quali sono add-on (erano 37)</span></div>
+</div></section>
+
+<section>
+<div class="col prose">
+<div class="kick">1 · CHE OPERAZIONI SONO</div>
+<h2>Sette operazioni su dieci hanno una <span class="hl">logica industriale.</span></h2>
+<p>Le operazioni strategiche sono 66 (49%), gli add-on di piattaforma 28 (21%). Insieme fanno il 69% del mese, contro il 73% di ottobre.</p><p>I buyout finanziari salgono a 21, erano 17. Il capitale per la crescita passa da 7 a 11 operazioni: Green Arrow entra in Piazza Italia con un aumento di capitale riservato, FSI e Simest sottoscrivono 29,7 mln in NVP.</p><p>I riassetti sono 4: le offerte sui complessi ex Ilva e su The Italian Sea Group, la cessione del ramo Goldoni Keestrack nella composizione negoziata, il passaggio di Evoca ai creditori.</p>
+</div>
+<div class="note">69% strategiche + add-on (73% a ottobre)</div>
+<div class="chart"><ul class="bars"><li><span>Strategica</span><div class="bt"><i style="width:100.0%"></i></div><b>66 · 49%</b></li><li><span>Add-on di piattaforma</span><div class="bt"><i style="width:42.4%"></i></div><b>28 · 21%</b></li><li><span>Buyout finanziario</span><div class="bt"><i style="width:31.8%"></i></div><b>21 · 15%</b></li><li><span>Capitale per la crescita</span><div class="bt"><i style="width:16.7%"></i></div><b>11 · 8%</b></li><li><span>Asset deal</span><div class="bt"><i style="width:9.1%"></i></div><b>6 · 4%</b></li><li><span>Riassetto</span><div class="bt"><i style="width:6.1%"></i></div><b>4 · 3%</b></li></ul><p class="cap">Natura delle operazioni. Base: 136 operazioni annunciate a novembre 2026, rumor esclusi.</p></div></section>
+
+<section>
+<div class="col prose">
+<div class="kick">2 · CHI COMPRA</div>
+<h2>Il private equity sale a un terzo del mercato e <span class="hl">compra per aggregare.</span></h2>
+<p>Gli industriali restano i primi compratori con 74 operazioni (54%). Il private equity arriva a 47 (35%), erano 37 a ottobre (28%).</p><p>Dei 47 deal dei fondi, 27 sono add-on, 15 buyout, 4 ingressi in capitale per la crescita e 1 un riassetto. Le piattaforme si allargano: HOFI nei servizi funebri, Convergo nel brokeraggio, Syclef nella refrigerazione.</p><p>Le family office e holding di famiglia salgono a 8 (erano 5): la holding di Ivan Glasenberg in Campagnolo, la famiglia Scagliarini in BPB Medica, la famiglia Radici in Liski, Exor in bioMérieux. Gli investitori istituzionali scendono da 13 a 4.</p>
+</div>
+<div class="note">fondi: da 37 a 47 operazioni</div>
+<div class="two"><div class="chart"><ul class="bars"><li><span>Industriale</span><div class="bt"><i style="width:100.0%"></i></div><b>74 · 54%</b></li><li><span>Private equity</span><div class="bt"><i style="width:63.5%"></i></div><b>47 · 35%</b></li><li><span>Family office e holding di famiglia</span><div class="bt"><i style="width:10.8%"></i></div><b>8 · 6%</b></li><li><span>Istituzionale o pubblico</span><div class="bt"><i style="width:5.4%"></i></div><b>4 · 3%</b></li><li><span>Non comunicato</span><div class="bt"><i style="width:4.1%"></i></div><b>3 · 2%</b></li></ul><p class="cap">Tipo di acquirente. Base: 136 operazioni.</p></div><div class="chart"><ul class="bars"><li><span>Add-on di piattaforma</span><div class="bt"><i style="width:100.0%"></i></div><b>27 · 57%</b></li><li><span>Buyout finanziario</span><div class="bt"><i style="width:55.6%"></i></div><b>15 · 32%</b></li><li><span>Capitale per la crescita</span><div class="bt"><i style="width:14.8%"></i></div><b>4 · 9%</b></li><li><span>Riassetto</span><div class="bt"><i style="width:3.7%"></i></div><b>1 · 2%</b></li></ul><p class="cap">Cosa fa il private equity. Base: 47 operazioni con acquirente private equity.</p></div></div></section>
+
+<section>
+<div class="col prose">
+<div class="kick">3 · LE STRATEGIE</div>
+<h2>Il consolidamento guida <span class="hl">due operazioni strategiche su tre.</span></h2>
+<p>Sulle 94 operazioni strategiche e add-on, il consolidamento è la leva principale in 61 casi (65%). A ottobre era 44 su 96 (46%).</p><p>L'internazionalizzazione si dimezza: 14 casi, erano 28. Con le leve secondarie, il consolidamento compare 70 volte, l'internazionalizzazione 26, filiera e diversificazione 10 ciascuna, la tecnologia 9.</p>
+</div>
+<div class="note">consolidamento: dal 46% al 65%</div>
+<div class="chart"><ul class="bars"><li><span>Consolidamento</span><div class="bt"><i style="width:100.0%"></i></div><b>61 · 65%</b></li><li><span>Internazionalizzazione</span><div class="bt"><i style="width:23.0%"></i></div><b>14 · 15%</b></li><li><span>Integrazione di filiera</span><div class="bt"><i style="width:13.1%"></i></div><b>8 · 9%</b></li><li><span>Diversificazione</span><div class="bt"><i style="width:13.1%"></i></div><b>8 · 9%</b></li><li><span>Riposizionamento tecnologico</span><div class="bt"><i style="width:4.9%"></i></div><b>3 · 3%</b></li></ul><p class="cap">Leva principale. Base: 94 operazioni strategiche e add-on di piattaforma.</p></div>
+<ul class="levers">
+<li><b>Consolidamento</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bianalisi, controllata da Charme Capital Partners, annuncia sei acquisizioni tra Toscana, Veneto e Puglia: laboratori di analisi, diagnostica per immagini, poliambulatori.</span></li>
+<li><b>Internazionalizzazione</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Princes Group compra da Mondelez le attività francesi nei sostituti del pane e nelle barrette: Heudebert, Cracotte, Grany e tre stabilimenti.</span></li>
+<li><b>Integrazione di filiera</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Acciaieria Arvedi ottiene il via libera della Commissione UE per i centri servizio di ArcelorMittal CLN, che distribuiscono e lavorano prodotti piani in acciaio.</span></li>
+<li><b>Diversificazione</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Andriani, nota per la pasta senza glutine, compra PU-MA di Bisceglie ed entra nei sughi pronti e nei pesti, in gran parte biologici.</span></li>
+<li><b>Riposizionamento tecnologico</b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Nextchem USA (Gruppo Maire) acquista da Chart Industries le tecnologie per la liquefazione del gas naturale, con oltre 90 brevetti.</span></li>
+</ul></section>
+
+<section>
+<div class="col prose">
+<div class="kick">4 · DA DOVE A DOVE</div>
+<h2>Il mercato resta domestico e <span class="hl">gli acquisti all'estero rallentano.</span></h2>
+<p>Le operazioni tra italiani sono 89 (65%), erano 77. Gli acquirenti esteri in Italia sono 24, erano 26. Gli acquisti italiani all'estero scendono da 21 a 14.</p><p>Fuori confine si va soprattutto negli Stati Uniti: Bending Spoons su Mailchimp, Enel su un portafoglio solare in South Carolina, Nextchem sulle tecnologie LNG di Chart. Tra chi compra in Italia la Francia è prima con 8 operazioni, da Savencia su Ferrari Formaggi a Carmila su IGD. Seguono Belgio, Canada, Paesi Bassi e Svezia con 2 ciascuno; altri otto Paesi ne contano una.</p>
+</div>
+<div class="note">Italia → estero: da 21 a 14</div>
+<div class="two"><div class="chart"><ul class="bars"><li><span>Italia → Italia</span><div class="bt"><i style="width:100.0%"></i></div><b>89 · 65%</b></li><li><span>Estero → Italia</span><div class="bt"><i style="width:27.0%"></i></div><b>24 · 18%</b></li><li><span>Italia → estero</span><div class="bt"><i style="width:15.7%"></i></div><b>14 · 10%</b></li><li><span>Non determinabile</span><div class="bt"><i style="width:10.1%"></i></div><b>9 · 7%</b></li></ul><p class="cap">Direzione delle operazioni. Base: 136 operazioni.</p></div><div class="chart"><ul class="bars"><li><span>Altri 7 Paesi</span><div class="bt"><i style="width:100.0%"></i></div><b>7</b></li><li><span>Stati Uniti</span><div class="bt"><i style="width:42.9%"></i></div><b>3</b></li><li><span>Francia</span><div class="bt"><i style="width:28.6%"></i></div><b>2</b></li><li><span>Polonia</span><div class="bt"><i style="width:28.6%"></i></div><b>2</b></li></ul><p class="cap">Paesi di destinazione degli acquisti italiani all'estero. Altri, uno ciascuno: Cina, Germania, Messico, Paesi Bassi, Spagna, Svizzera, Turchia. Base: 14 operazioni.</p></div></div></section>
+
+<section>
+<div class="col prose">
+<div class="kick">5 · SETTORI IN MOVIMENTO</div>
+<h2>Sanità e tecnologia crescono, <span class="hl">il food rallenta.</span></h2>
+<p>Industria e meccanica resta il primo settore con 37 operazioni, erano 42. Seguono i servizi con 31.</p><p>La tecnologia passa da 12 a 20 operazioni, spinta dalla cybersecurity: oltre al polo Thexion, Xenon FIDEC chiude l'ingresso in DEAS. La sanità sale da 7 a 17, con le sei acquisizioni di Bianalisi, le farmacie di Hippocrates, l'ospedale Maria Luigia per KOS e le due società polacche di Biofarma.</p><p>Il food scende da 19 a 9 operazioni. L'energia resta stabile a 12, con il biometano al centro: F2i e Femo Gas sugli impianti di Snam, Sosteneo sulla piattaforma Retina.</p>
+</div>
+<div class="note">sanità da 7 a 17 · food da 19 a 9</div>
+<div class="chart"><ul class="bars"><li><span>Industria e meccanica</span><div class="bt"><i style="width:100.0%"></i></div><b>37 · 27%</b></li><li><span>Servizi alle imprese e alle persone</span><div class="bt"><i style="width:83.8%"></i></div><b>31 · 23%</b></li><li><span>Tecnologia e digitale</span><div class="bt"><i style="width:54.1%"></i></div><b>20 · 15%</b></li><li><span>Sanità e life science</span><div class="bt"><i style="width:45.9%"></i></div><b>17 · 12%</b></li><li><span>Energia e ambiente</span><div class="bt"><i style="width:32.4%"></i></div><b>12 · 9%</b></li><li><span>Food e agroalimentare</span><div class="bt"><i style="width:24.3%"></i></div><b>9 · 7%</b></li><li><span>Turismo e ospitalità</span><div class="bt"><i style="width:13.5%"></i></div><b>5 · 4%</b></li><li><span>Logistica e trasporti</span><div class="bt"><i style="width:8.1%"></i></div><b>3 · 2%</b></li><li><span>Banche</span><div class="bt"><i style="width:5.4%"></i></div><b>2 · 1%</b></li></ul><p class="cap">Macro-settore del target. Base: 136 operazioni.</p></div></section>
+
+<section>
+<div class="col prose">
+<div class="kick">6 · PERCHÉ SI VENDE</div>
+<h2>Quando il motivo è noto, <span class="hl">chi vende resta.</span></h2>
+<p>Il motivo della vendita è dichiarato in 65 operazioni su 136. In 11 casi non c'è un venditore perché si tratta di aumenti di capitale; in 60 il motivo non è indicato.</p><p>Sulle 65 con motivo noto, il venditore resta socio o alla guida in 37 casi (57%). A ottobre era il 52%. Nel Gruppo Master la famiglia tiene il 40% e la guida; nei cinque ingressi del polo Thexion i fondatori reinvestono.</p><p>Le cessioni non core sono 14: Metso, Mondelez, Intuit e Snam vendono attività fuori dal proprio perimetro. Le uscite di investitori scendono da 13 a 7, tra cui Star Capital da BSI Diagnostics dopo nove anni. I casi di crisi sono 5, i passaggi generazionali dichiarati 2.</p>
+</div>
+<div class="note">57% resta socio o alla guida (52% a ottobre)</div>
+<div class="chart"><ul class="bars"><li><span>Il venditore resta socio o alla guida</span><div class="bt"><i style="width:100.0%"></i></div><b>37 · 57%</b></li><li><span>Cessione non core</span><div class="bt"><i style="width:37.8%"></i></div><b>14 · 22%</b></li><li><span>Uscita di un investitore</span><div class="bt"><i style="width:18.9%"></i></div><b>7 · 11%</b></li><li><span>Crisi</span><div class="bt"><i style="width:13.5%"></i></div><b>5 · 8%</b></li><li><span>Passaggio generazionale</span><div class="bt"><i style="width:5.4%"></i></div><b>2 · 3%</b></li></ul><p class="cap">Motivo della vendita. Base: 65 operazioni con motivo noto (esclusi 60 non dichiarati e 11 aumenti di capitale).</p></div></section>
+
+<section style="border-bottom:0">
+<div class="col prose">
+<div class="kick">7 · I DEAL DEL MESE</div>
+<h2>Cinque operazioni commentate a novembre, <span class="hl">una per ogni leva.</span></h2>
+<p>Le schede riprendono i post pubblicati durante il mese, con gli appunti che li accompagnavano.</p>
+</div>
+<div class="deals">
+<article class="deal"><div class="pw"><div class="poster" role="img" aria-label="Cinque piccoli, un solo interlocutore."><div class="a-head"><span>APPUNTI DI M&amp;A</span><span>n. 27 · 17.11.2026</span></div><div class="a-title"><span>Cinque piccoli,</span><span>un solo</span><span class="a-hl">interlocutore.</span></div><div class="a-mid"><span class="a-circle">5</span><span class="a-red">società, un solo polo</span></div><div class="a-boxes"><div class="a-box"><span class="a-lab">ITALIA · PRIVATE EQUITY</span><b>Xenon FIDEC</b><span class="a-val">40 mln € per altri add-on</span></div><svg class="a-arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a-box"><span class="a-lab">ITALIA · 5 SOCIETÀ</span><b>Thexion</b><span class="a-val">600+ persone · 80 mln €</span></div></div><div class="a-blue">i fondatori reinvestono e restano soci</div><div class="pin"><span>LA MIA LETTURA</span>Il polo regge se chi vende resta dentro.</div><div class="a-foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: BeBeez, MF Milano Finanza</span></div></div></div><div class="key">Consolidamento</div><div class="when">POST DEL 17 NOVEMBRE</div><h3>Xenon FIDEC → Exi, Dinets, Stone Security, RJ45Lab, Evolumia (Thexion)</h3><p>Xenon FIDEC aggrega cinque specialisti italiani di cybersecurity, ciascuno con il proprio marchio, in un polo dedicato alle infrastrutture critiche di energia e telecomunicazioni. L'obiettivo dichiarato è raggiungere la scala che grandi clienti e pubblica amministrazione richiedono, coprendo l'intero ciclo dalla diagnosi alla gestione operativa. Il reinvestimento dei fondatori trattiene nel gruppo le competenze che ne costituiscono il valore.</p><p class="links"><a href="https://bebeez.it/private-equity/acquisendo-cinque-societa-nella-cybersecurity-xenon-fidec-da-vita-a-thexion-nuovo-polo-di-settore-da-80-mln-euro-di-ricavi-aggregati/">BeBeez</a> · <a href="https://www.milanofinanza.it/news/cybersecurity-xenon-fidec-lancia-thexion-cinque-societa-80-milioni-di-ricavi-202611111926391175">MF Milano Finanza</a></p></article>
+<article class="deal"><div class="pw"><div class="poster" role="img" aria-label="In Cina un passo alla volta."><div class="a-head"><span>APPUNTI DI M&amp;A</span><span>n. 18 · 04.11.2026</span></div><div class="a-title"><span>In Cina</span><span>un passo</span><span class="a-hl">alla volta.</span></div><div class="a-mid"><span class="a-circle">60%</span><span class="a-red">di Qiyang, a Hangzhou</span></div><div class="a-boxes"><div class="a-box"><span class="a-lab">ITALIA</span><b>Seco</b><span class="a-val">Asia-Pacifico: 7% dei ricavi</span></div><svg class="a-arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a-box"><span class="a-lab">CINA · HANGZHOU</span><b>Qiyang</b><span class="a-val">12 mln € · 80 persone</span></div></div><div class="a-blue">in Cina dal 2019 con Fannal, ora al 100%</div><div class="pin"><span>LA MIA LETTURA</span>Prima un socio locale, poi il controllo pieno.</div><div class="a-foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: MF Milano Finanza (2/11/2026)</span></div></div></div><div class="key">Internazionalizzazione</div><div class="when">POST DEL 4 NOVEMBRE</div><h3>Seco → Qiyang e Fannal Electronics</h3><p>Seco rafforza la presenza in Asia-Pacifico, che nel 2025 pesava il 7% dei ricavi, comprando il 60% di Qiyang e salendo al 100% di Fannal. Il gruppo aggiunge ricerca e sviluppo e produzione locale, per progettare e consegnare vicino ai clienti della regione. Il percorso è graduale: anni di maggioranza in Fannal con soci locali, poi il controllo pieno e un nuovo tassello.</p><p class="links"><a href="https://www.milanofinanza.it/news/seco-maxi-operazione-in-cina-acquisisce-il-60-di-qiyang-e-sale-al-100-in-fannal-202611020852041311">MF Milano Finanza</a></p></article>
+<article class="deal"><div class="pw"><div class="poster" role="img" aria-label="Ciò che uno vende, all'altro mancava da tempo."><div class="a-head"><span>APPUNTI DI M&amp;A</span><span>n. 23 · 11.11.2026</span></div><div class="a-title"><span>Ciò che uno vende,</span><span>all'altro</span><span class="a-hl">mancava da tempo.</span></div><div class="a-mid"><span class="a-circle">40 mln</span><span class="a-red">di EV, di cui 8 in earn-out</span></div><div class="a-boxes"><div class="a-box"><span class="a-lab">ITALIA · GRUPPO MAIRE</span><b>Nextchem</b><span class="a-val">dopo ETEK e Meab nel 2026</span></div><svg class="a-arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a-box"><span class="a-lab">GERMANIA · OBERURSEL</span><b>Business Metso</b><span class="a-val">180 persone · 60+ brevetti</span></div></div><div class="a-blue">Metso vende per concentrarsi su minerali e raffinazione</div><div class="pin"><span>LA MIA LETTURA</span>Il carve-out si firma. Si vince dopo.</div><div class="a-foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: Teleborsa (10/11/2026)</span></div></div></div><div class="key">Riposizionamento tecnologico</div><div class="when">POST DELL'11 NOVEMBRE</div><h3>Nextchem (Maire) → business Metso metalli e prodotti chimici</h3><p>Nextchem compra da Metso tecnologie proprietarie per la lavorazione dei minerali e il trattamento dei gas metallurgici, con oltre 1.000 referenze nel mondo e un team di circa 180 professionisti tra Germania, Svezia e India. È la terza operazione del 2026 sui metalli critici e porta il gruppo verso i mercati legati a elettrificazione e infrastrutture per l'intelligenza artificiale. Metso, dal canto suo, cede per concentrarsi su minerali e raffinazione.</p><p class="links"><a href="https://www.teleborsa.it/News/2026/11/10/nextchem-maire-acquisisce-da-metso-business-per-lavorazione-dei-metalli-e-dei-prodotti-chimici-35.html">Teleborsa</a></p></article>
+<article class="deal"><div class="pw"><div class="poster" role="img" aria-label="Chi ha il cliente decide dove arriva la merce."><div class="a-head"><span>APPUNTI DI M&amp;A</span><span>n. 16 · 02.11.2026</span></div><div class="a-title"><span>Chi ha il cliente</span><span>decide dove</span><span class="a-hl">arriva la merce.</span></div><div class="a-mid"><span class="a-circle">1828</span><span class="a-red">nasce il Gruppo Tarros</span></div><div class="a-boxes"><div class="a-box"><span class="a-lab">ITALIA · GRUPPO EUROKAI</span><b>Contship</b><span class="a-val">terminal e intermodale</span></div><svg class="a-arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a-box"><span class="a-lab">LA SPEZIA</span><b>Gruppo Tarros</b><span class="a-val">751 persone · 2.700 clienti</span></div></div><div class="a-blue">31 porti in 16 Paesi</div><div class="pin"><span>LA MIA LETTURA</span>Chi ha il cliente decide dove arriva la merce.</div><div class="a-foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: Contship, Eurokai, Il Sole 24 Ore</span></div></div></div><div class="key">Integrazione di filiera</div><div class="when">POST DEL 2 NOVEMBRE</div><h3>Contship (Sogemar) → Gruppo Tarros</h3><p>Contship, che gestisce terminal e trasporto intermodale, compra il Gruppo Tarros con la sua rete marittima e 2.700 clienti in 16 Paesi. L'obiettivo dichiarato è una piattaforma unica tra nave, treno e camion sul corridoio Europa-Mediterraneo-Nord Africa. Chi controlla il rapporto diretto con chi spedisce può orientare i flussi verso le proprie infrastrutture, invece di aspettarli.</p><p class="links"><a href="https://www.hellenicshippingnews.com/contship-and-tarros-agreement-signed-for-the-acquisition-of-the-tarros-group/">Comunicato Contship</a> · <a href="https://en.ilsole24ore.com/art/contship-has-signed-an-agreement-to-acquire-the-tarros-group-AJE0S0wB">Il Sole 24 Ore</a></p></article>
+<article class="deal"><div class="pw"><div class="poster" role="img" aria-label="Il capitale che resta in azienda."><div class="a-head"><span>APPUNTI DI M&amp;A</span><span>n. 26 · 16.11.2026</span></div><div class="a-title"><span>Il capitale</span><span>che resta</span><span class="a-hl">in azienda.</span></div><div class="a-mid"><span class="a-circle">80%</span><span class="a-red">dei 10 mln entra in azienda</span></div><div class="a-boxes"><div class="a-box"><span class="a-lab">ITALIA · MOTOR VALLEY</span><b>Viaemilia Investments</b><span class="a-val">Cherry Bay e Dallara</span></div><svg class="a-arrow" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 14 C12 4 24 4 34 11" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round"/><path d="M27 4 L36 12 L25 16" fill="none" stroke="#d62828" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="a-box"><span class="a-lab">ITALIA · VARANO (PR)</span><b>Bercella</b><span class="a-val">~35 mln € di ordini</span></div></div><div class="a-blue">la famiglia tiene il 70% e la guida dell'azienda</div><div class="pin"><span>LA MIA LETTURA</span>Un socio che conosce il mestiere vale più dell'assegno.</div><div class="a-foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: Il Sole 24 Ore, BeBeez</span></div></div></div><div class="key">Capitale e fondatori</div><div class="when">POST DEL 16 NOVEMBRE</div><h3>Viaemilia Investments → Bercella (30%)</h3><p>Il primo investimento di Viaemilia Investments porta in Bercella capitale destinato soprattutto alla crescita: otto dei dieci milioni sono un aumento di capitale. La famiglia mantiene il 70% e la guida, mentre il socio porta anche le competenze industriali di Dallara, attiva nello stesso distretto. Le risorse servono a fare dell'aerospazio il principale motore di crescita, passare alla produzione in serie e crescere negli Stati Uniti, anche con acquisizioni.</p><p class="links"><a href="https://www.ilsole24ore.com/art/viaemilia-investments-punta-crescita-pmi-motor-valley-AJLRP2CC">Il Sole 24 Ore</a> · <a href="https://bebeez.it/private-equity/cherry-bay-capital-e-gruppo-dallara-lanciano-viaemilia-investments-che-investe-10-mln-euro-per-il-30-di-bercella/">BeBeez</a></p></article>
+</div>
+</section>
+<div class="foot"><span>Sante Maiolica · M&amp;A, letto da vicino</span><span>Fonte: M&amp;A Monitor Italia, novembre 2026</span></div>
+</div>
+</body></html>
